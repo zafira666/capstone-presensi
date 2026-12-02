@@ -1,0 +1,9 @@
+# Folder bukti izin: tidak boleh diakses langsung / dieksekusi.
+# File disajikan lewat actions/bukti.php yang melakukan pengecekan hak akses.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
